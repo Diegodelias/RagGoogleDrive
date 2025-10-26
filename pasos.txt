@@ -1,0 +1,6 @@
+- Ruta de la base de datos Chroma
+- Cargar API de OpenAI
+- Cargar modelo de embeddings
+- Conexión a Google Drive
+- Dividir texto y guardar en base de datos vectorial
+- Obtener métodos de la base de datos vectorial
